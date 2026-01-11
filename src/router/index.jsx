@@ -4,6 +4,8 @@ import Home from '../page/one/Home';
 import Home1 from '../page/Two/Home1';
 import List from '../page/Two/List';
 import Type from '../page/Two/Type';
+import Login from '../page/Three/Login';
+import List1 from '../page/Three/List';
 
 const router=createBrowserRouter([
     {
@@ -28,6 +30,17 @@ const router=createBrowserRouter([
             }
                 ]
             },
+            {
+                path:'/three',
+                element:<Login/>
+            
+                
+            },
+            
+                    {
+                        path:'/three/list',
+                        element:<List1/>
+                    }
         
         ]
     }

@@ -107,5 +107,107 @@
       "status": true
     }
   ],
-  "list": []
+  "list": [],
+  "cars":[
+  {
+    "id": 1,
+    "brand": "比亚迪",
+    "model": "海豹07 DM-i 1.5T 121KM 尊贵型",
+    "latestRelease": "2025-12-10",
+    "price": 175800,
+    "city": "西安市",
+    "owner": "张先生",
+    "ownerPhone": "13909234567"
+  },
+  {
+    "id": 2,
+    "brand": "特斯拉",
+    "model": "Model 3 后轮驱动版",
+    "latestRelease": "2025-11-25",
+    "price": 231900,
+    "city": "上海市",
+    "owner": "李女士",
+    "ownerPhone": "13812345678"
+  },
+  {
+    "id": 3,
+    "brand": "大众",
+    "model": "迈腾 380TSI DSG 旗舰型",
+    "latestRelease": "2025-12-01",
+    "price": 249900,
+    "city": "北京市",
+    "owner": "王先生",
+    "ownerPhone": "13798765432"
+  },
+  {
+    "id": 4,
+    "brand": "丰田",
+    "model": "凯美瑞 双擎 2.5HG 豪华版",
+    "latestRelease": "2025-11-18",
+    "price": 219800,
+    "city": "广州市",
+    "owner": "陈女士",
+    "ownerPhone": "13656789012"
+  },
+  {
+    "id": 5,
+    "brand": "理想",
+    "model": "L7 Air",
+    "latestRelease": "2025-12-05",
+    "price": 289800,
+    "city": "杭州市",
+    "owner": "赵先生",
+    "ownerPhone": "13523456789"
+  },
+  {
+    "id": 6,
+    "brand": "宝马",
+    "model": "325Li M运动套装",
+    "latestRelease": "2025-11-30",
+    "price": 349900,
+    "city": "南京市",
+    "owner": "周先生",
+    "ownerPhone": "13487654321"
+  },
+  {
+    "id": 7,
+    "brand": "奥迪",
+    "model": "A4L 40 TFSI 时尚动感型",
+    "latestRelease": "2025-12-08",
+    "price": 321800,
+    "city": "成都市",
+    "owner": "吴女士",
+    "ownerPhone": "13398761234"
+  },
+  {
+    "id": 8,
+    "brand": "蔚来",
+    "model": "ET5T 75kWh 标准版",
+    "latestRelease": "2025-11-20",
+    "price": 298000,
+    "city": "苏州市",
+    "owner": "郑先生",
+    "ownerPhone": "13265437890"
+  },
+  {
+    "id": 9,
+    "brand": "本田",
+    "model": "CR-V 锐·混动 2.0L 两驱净驰版",
+    "latestRelease": "2025-12-03",
+    "price": 225800,
+    "city": "武汉市",
+    "owner": "马女士",
+    "ownerPhone": "13112345678"
+  },
+  {
+    "id": 10,
+    "brand": "小鹏",
+    "model": "P7i 702 Max 后驱版",
+    "latestRelease": "2025-11-28",
+    "price": 245900,
+    "city": "深圳市",
+    "owner": "冯先生",
+    "ownerPhone": "13087654321"
+  }
+]
 }
